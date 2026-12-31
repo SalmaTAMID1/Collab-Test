@@ -1,0 +1,23 @@
+[
+  {
+    "nom": "Domaine de Douiet",
+    "localisation": "Route de Fès à Sidi Kacem, près de Fès",
+    "region": "Fès-Meknès",
+    "pays": "Maroc",
+    "source": "https://www.onssa.gov.ma/wp-content/uploads/2026/01/Liste-Etab-LPL-Agr-Aut.pdf"
+  },
+  {
+    "nom": "Domaine Kouacem",
+    "localisation": "Ouled Abbou, province de Berrechid",
+    "region": "Casablanca-Settat",
+    "pays": "Maroc",
+    "source": "https://www.onssa.gov.ma/wp-content/uploads/2026/01/Liste-Etab-LPL-Agr-Aut.pdf#page=56"
+  },
+  {
+    "nom": "Domaine Bouderra",
+    "localisation": "Douar Ouled Mhamed, Sidi Slimane",
+    "region": "Rabat-Salé-Kénitra",
+    "pays": "Maroc",
+    "source": "https://medea.ccpb.it/ricercaProdotti/repository/ElencoCertificati/OperatoriCertificatiConformita_848-18_2026-04-07.pdf#page=7"
+  }
+]
